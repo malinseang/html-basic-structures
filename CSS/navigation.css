@@ -1,0 +1,28 @@
+#nav {
+    list-style-type: none;
+    width: 100%;
+    height: 100px;
+
+    display: flex;
+    justify-content: space-evenly;      /* horizontal center */
+    align-items: center;          /* vertical center */
+
+    background-color: pink;
+    padding: 0;
+    margin: 0;
+}
+
+#nav li {
+    background-color: yellow;
+    padding: 5px;
+    border: 2px solid green;
+}
+
+#nav li:hover {
+    background-color: pink;
+}
+
+#nav a {
+    text-decoration: none;
+    color: black;
+}

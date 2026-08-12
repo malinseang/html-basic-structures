@@ -1,0 +1,30 @@
+div{
+    width: 250px;
+    height: 200px;
+    margin: 20px
+}
+#linear1{
+    background-image: linear-gradient(red, blue) ;
+}
+#linear1{
+    background-image: linear-gradient(red, orange, blue) ;
+}
+#linear2{
+    background-image: linear-gradient(30deg,red, blue, orange)
+}
+#linear3{
+    background-image: linear-gradient(to bottom right, rgba(255,0,0,.587), rgb(62, 161, 62), rgb(207, 18, 207)) ;
+}
+#radial1{
+    background-image: radial-gradient(red, blue) ;
+}
+#radial2{
+    background-image: radial-gradient(red, blue) ;
+}
+#radial3{
+    width: 300px;
+    background-image: radial-gradient(red, blue) ;
+}
+#radial4{
+    background-image: radial-gradient(circle,red, blue) ;
+}

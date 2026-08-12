@@ -1,0 +1,18 @@
+
+#menu{
+    list-style-type: none;
+}
+#menu li{
+    display: inline-block;
+    text-decoration: none;
+    background-color: yellow;
+    padding: 5px;
+    border: 2px solid green;
+}
+#menu li:hover{
+    background-color: pink;
+}
+#menu a{
+    text-decoration: none;
+    color: black;
+}
